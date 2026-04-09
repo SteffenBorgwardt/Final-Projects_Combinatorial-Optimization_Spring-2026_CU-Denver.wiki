@@ -3,6 +3,7 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 ## **Contributors**
 
 [First_Name Last_Name](Link to personal page)
+[Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Sam-Harris)
 
 Please add this information as per project plan.
 
