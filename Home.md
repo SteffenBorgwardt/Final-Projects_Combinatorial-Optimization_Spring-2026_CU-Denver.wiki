@@ -8,7 +8,7 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 
 [Hunter Pearson](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Hunter-Pearson)
 
-[Raina Burton](https://github.com/rainaburton/test/wiki/Raina-Burton)
+[Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Raina-Burton)
 
 Please add this information as per project plan.
 
