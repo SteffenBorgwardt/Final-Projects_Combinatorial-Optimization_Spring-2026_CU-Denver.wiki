@@ -10,6 +10,8 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 
 [Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Raina-Burton)
 
+[Grace Truong](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Grace-Truong)
+
 Please add this information as per project plan.
 
 ## **Projects**
