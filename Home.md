@@ -12,6 +12,8 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 
 [Grace Truong](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Grace-Truong)
 
+[Ari Holcombe Pomerance](Ari-Holcombe-Pomerance)
+
 Please add this information as per project plan.
 
 ## **Projects**
