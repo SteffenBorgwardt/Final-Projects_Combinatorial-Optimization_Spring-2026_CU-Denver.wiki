@@ -1,1 +1,2 @@
-Optimization problem
+Hello, My name is Khadija, I am a phD student in Electrical Engineering department at CU Denver. My interest is power system and control stability.
+I am working on my project of the course of combinational optimization, currently I am looking for topics about Electric flow algorithm that used in power system and its application.
