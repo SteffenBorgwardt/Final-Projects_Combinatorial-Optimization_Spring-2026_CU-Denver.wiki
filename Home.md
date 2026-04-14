@@ -17,6 +17,7 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 [Aidan Johnson](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Aidan-Johnson)
 
 [Baihan Liu](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Baihan-Liu)
+
 Please add this information as per project plan.
 
 ## **Projects**
