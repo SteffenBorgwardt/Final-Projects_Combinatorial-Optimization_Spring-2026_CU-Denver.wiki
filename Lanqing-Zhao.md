@@ -4,5 +4,5 @@ My name is Lanqing Zhao, and I am currently a master’s student at CU Denver. M
 
 I received my BS in Statistics and Math from Purdue University and MS in Data Science from University of Denver.
 
-For Combinatorial Optimization Final Project, I will be working on topics related to strategies to design polynomial-time algorithms.
+For Combinatorial Optimization final project, I will be working on topics related to strategies to design polynomial-time algorithms.
 
