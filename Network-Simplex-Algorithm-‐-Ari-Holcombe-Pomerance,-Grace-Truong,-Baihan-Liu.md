@@ -1,4 +1,4 @@
 **Author**: 
--[Ari Holcombe Pomerance], [Grace Truong], [Baihan Liu]
+-Ari Holcombe Pomerance, Grace Truong, Baihan Liu
 
 
