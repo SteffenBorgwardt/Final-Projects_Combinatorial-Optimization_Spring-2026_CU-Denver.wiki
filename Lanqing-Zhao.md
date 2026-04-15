@@ -1,6 +1,6 @@
 ## About me
 
-My name is Lanqing Zhao, and I am currently a master’s student. My interested areas include Machine Learning, Data Science, and Optimization.
+My name is Lanqing Zhao, and I am currently a master’s student at CU Denver. My interested areas include Machine Learning, Data Science, and Optimization.
 
 I received my BS in Statistics and Math from Purdue University and MS in Data Science from University of Denver.
 
