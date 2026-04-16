@@ -1,3 +1,0 @@
-## Author Lanqing Zhao
-
-TBD
