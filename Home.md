@@ -37,3 +37,5 @@ Please add this information as per project plan.
 
 [Shortest Path Algorithms - Aidan Johnson, Hunter Pearson, Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Shortest-Path-Algorithms-%E2%80%90-Aidan-Johnson,-Hunter-Pearson,-and-Sam-Harris)
 
+[A Survey of Oracles in Combinatorial Optimization - Amanda Ward & Michael Boyce](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/A-Survey-of-Oracles-in-Combinatorial-Optimization-%E2%80%90-Amanda-Ward-&-Michael-Boyce)
+
