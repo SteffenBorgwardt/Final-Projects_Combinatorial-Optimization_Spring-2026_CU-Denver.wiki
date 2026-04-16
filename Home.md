@@ -35,3 +35,5 @@ Please add this information as per project plan.
 
 [Network Simplex Algorithm - Ari Holcombe Pomerance, Grace-Truong, Baihan-Liu](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Network-Simplex-Algorithm-%E2%80%90-Ari-Holcombe-Pomerance,-Grace-Truong,-Baihan-Liu)
 
+[Shortest Path Algorithms - Aidan Johnson, Hunter Pearson, Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Shortest-Path-Algorithms-%E2%80%90-Aidan-Johnson,-Hunter-Pearson,-and-Sam-Harris)
+
