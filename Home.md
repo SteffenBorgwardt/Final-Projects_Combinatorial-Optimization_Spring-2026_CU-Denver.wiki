@@ -20,6 +20,8 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 
 [Lanqing Zhao](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Lanqing-Zhao)
 
+[Michael Boyce](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Michael-Boyce)
+
 [Amanda Ward](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Amanda-Ward)
 
 Please add this information as per project plan.
