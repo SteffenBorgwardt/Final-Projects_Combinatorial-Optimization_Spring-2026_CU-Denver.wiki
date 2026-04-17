@@ -16,6 +16,7 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 
 [Aidan Johnson](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Aidan-Johnson)
 
+
 [Baihan Liu](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Baihan-Liu)
 
 [Lanqing Zhao](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Lanqing-Zhao)
@@ -41,3 +42,5 @@ Please add this information as per project plan.
 [A Survey of Oracles in Combinatorial Optimization - Amanda Ward & Michael Boyce](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/A-Survey-of-Oracles-in-Combinatorial-Optimization-%E2%80%90-Amanda-Ward-&-Michael-Boyce)
 
 [Strategies to Design Polynomial-Time Algorithms - Lanqing Zhao](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Strategies-to-Design-Polynomial%E2%80%90Time-Algorithms)
+
+[Polynomial Reductions](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Polynomial-Reductions)
