@@ -1,1 +1,1 @@
-Polynomial Reductions
+Author: [Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Raina-Burton)
