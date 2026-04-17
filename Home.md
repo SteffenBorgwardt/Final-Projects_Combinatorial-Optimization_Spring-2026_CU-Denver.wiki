@@ -43,4 +43,4 @@ Please add this information as per project plan.
 
 [Strategies to Design Polynomial-Time Algorithms - Lanqing Zhao](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Strategies-to-Design-Polynomial%E2%80%90Time-Algorithms)
 
-[Polynomial Reductions](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Polynomial-Reductions)
+[Polynomial Reductions - Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Polynomial-Reductions)
