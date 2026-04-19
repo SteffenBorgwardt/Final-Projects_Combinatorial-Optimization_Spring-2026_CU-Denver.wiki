@@ -30,7 +30,7 @@ Please add this information as per project plan.
 
 ## **Projects**
 
-[Project Title - First and Last Names of Group](link to project page)
+[From cascade to interactome: a COVID-19 network for minimum vertex cut analysis - Carol Kiekhaefer](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Projects-Carol%E2%80%90Kiekhaefer%E2%80%90Project#final-project---carol-kiekhaefer)
 
 Please add this information as per project plan.
 
