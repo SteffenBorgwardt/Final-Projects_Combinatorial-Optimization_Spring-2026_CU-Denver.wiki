@@ -6,4 +6,4 @@ My personal page link:
 https://github.com/Amdoredk/khadija-Amdored.wiki.git
 
 ## Final Project
-- [[Final-Project-Khadija]]
+[[Electric Flow algorithm]]
