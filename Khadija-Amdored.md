@@ -2,7 +2,7 @@ Hello, My name is Khadija. I am a PhD student in the Electrical Engineering Depa
 
 Currently, I am working on a project related to electric flow algorithms, which aims to optimize power distribution in a small-scale grid. The project begins with modeling the electrical network and representing it using graph theory. It then involves implementing this model and applying algorithms—such as the Edmonds–Karp algorithm—to determine the maximum power flow through the network.
 
-My personal page link:
+## My personal page link:
 [[Khadija Amdored]]
 
 ## Final Project
