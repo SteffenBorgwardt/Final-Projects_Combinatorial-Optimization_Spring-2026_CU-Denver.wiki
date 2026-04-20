@@ -47,3 +47,6 @@ Please add this information as per project plan.
 [Strategies to Design Polynomial-Time Algorithms - Lanqing Zhao](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Strategies-to-Design-Polynomial%E2%80%90Time-Algorithms)
 
 [Polynomial Reductions - Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Polynomial-Reductions)
+
+[The Uncapacitated Facility Location and K-median Problems - John Pflugh](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/The-Uncapacitated-Facility-Location-and-K%E2%80%90median-Problems)
+
