@@ -39,7 +39,7 @@ In addition to explaining the theory of the network simplex algorithm, we will c
 We will specifically describe how to run an instance of network simplex using the Python package NetworkX, which provides a robust set of network analysis tools.
 
 # Materials
-[Project folder](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/44d88ff937b4741396f7c3278cf62719c864452c/Network%20Simplex%20Algorithm%20-%20Ari%2C%20Baihan%2C%20Grace)
+Our [project folder](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/44d88ff937b4741396f7c3278cf62719c864452c/Network%20Simplex%20Algorithm%20-%20Ari%2C%20Baihan%2C%20Grace) will contain our poster and relevant Python code.
 
 # Bibliography
 
