@@ -22,13 +22,15 @@ The pivot steps correspond to to redirecting flow along cycles in the graph to r
 We build the network simplex algorithm off the following two statements, which are proven in Korte \& Vygen 9.6.
 First, every feasible instance of the minimum cost flow problem has an optimal solution which is a spanning tree solution.
 Second, the basic solutions of
-$$
+
+$
 \begin{array}{rcll}
 	\Big\{x \in \RR^{E(G)} &:& 0 \leq x_e \leq u(e)  & \forall e \in E(G) \\[0.3em]
 			   & &  \displaystyle\sum_{(u, v) \in E(G)} x_{uv} - \displaystyle\sum_{(v, w) \in E(G)} x_{vw} = b(v)  & \forall v \in V(G)
 	\Big\},
 \end{array}
-$$
+$
+
 are precisely the spanning tree solutions of $(G, u, b, c)$.
 Along with the objective function $\sum_{e \in E(G)} c(e)x_e$, which we seek to minimize, this feasible region is a linear program formulation of the minimum cost flow problem.
 These statements lead directly to the formulation of the network simplex algorithm.
