@@ -44,3 +44,5 @@ Our [project folder](https://github.com/SteffenBorgwardt/Final-Projects_Combinat
 # Bibliography
 B. Korte, J. Vygen, Combinatorial Optimization, 6th edition, Theory and Algorithms, Springer, 2018 
 
+NetworkX Documentation. [[URL](https://networkx.org/documentation/stable/reference/algorithms/generated/networkx.algorithms.flow.network_simplex.html)]
+
