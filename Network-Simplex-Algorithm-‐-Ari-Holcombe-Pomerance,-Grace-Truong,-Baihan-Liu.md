@@ -17,7 +17,7 @@ First, every feasible instance of the minimum cost flow problem has an optimal s
 Second, the basic solutions of
 
 $$
-	\Big\{x \in \RR^{E(G)} : 0 \leq x_e \leq u(e)~\forall e \in E(G), \displaystyle\sum_{(u, v) \in E(G)} x_{uv} - \displaystyle\sum_{(v, w) \in E(G)} x_{vw} = b(v)~\forall~v \in V(G)\Big\}
+	\bigl\\{ x \in \mathbf{R}^{E(G)} : 0 \leq x_e \leq u(e)~\forall e \in E(G), \displaystyle\sum_{u:(u, v) \in E(G)} x_{uv} - \displaystyle\sum_{w:(v, w) \in E(G)} x_{vw} = b(v)~\forall~v \in V(G) \bigr\\}
 $$
 
 are precisely the spanning tree solutions of $(G, u, b, c)$.
