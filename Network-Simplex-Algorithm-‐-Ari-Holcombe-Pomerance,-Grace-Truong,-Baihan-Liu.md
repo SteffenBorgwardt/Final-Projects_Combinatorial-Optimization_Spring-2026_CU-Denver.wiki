@@ -4,8 +4,9 @@
 
 **Abstract**
 The minimum cost flow problem begins with a directed graph ($G$) where each edge is assigned an upper capacity ($u$) and a cost per unit flow ($c$). Each node is assigned a value $b$ that represents it supply or demand. The objective of a minimum cost flow problem is to find a $b$-flow $f$ whose cost $c(f)$ is minimal or to show that none exists. A $b$-flow in $(G,u)$ is a flow through the system where all edges satisfy the following conditions: (1) the flow through all edges do not exceed the upper capacities, (2) and the flow through a node satisfies the source and sink labels. We know a $b$-flow exists if and only if 
+
 $$
-\sum\limits_{e \in \delta^+(X)} u(e) \geq \sum\limits_{v\in X} b(v), \text{ for all }X \subseteq V(G).
+      \sum\limits_{e \in \delta^+(X)} u(e) \geq \sum\limits_{v\in X} b(v), \text{ for all }X \subseteq V(G).
 $$
 
 There exist many algorithms to solve the minimum cost flow problem [Korte \& Vygen 9.3--9.6].
