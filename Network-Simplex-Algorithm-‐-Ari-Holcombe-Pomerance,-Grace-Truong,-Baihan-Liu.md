@@ -39,7 +39,7 @@ In addition to explaining the theory of the network simplex algorithm, we will c
 We will specifically describe how to run an instance of network simplex using the Python package NetworkX, which provides a robust set of network analysis tools.
 
 # Materials
-
+[Github folder](Network Simplex Algorithm - Ari, Baihan, Grace)
 
 # Bibliography
 
