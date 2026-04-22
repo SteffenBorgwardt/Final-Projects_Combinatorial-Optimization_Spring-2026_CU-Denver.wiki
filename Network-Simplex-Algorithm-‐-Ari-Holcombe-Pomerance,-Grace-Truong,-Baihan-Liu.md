@@ -1,5 +1,5 @@
 # Author 
--[Ari Holcombe Pomerance](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Ari-Holcombe-Pomerance), [Grace Truong](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Grace-Truong), [Baihan Liu](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Baihan-Liu)
+[Ari Holcombe Pomerance](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Ari-Holcombe-Pomerance), [Grace Truong](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Grace-Truong), [Baihan Liu](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Baihan-Liu)
 
 
 # Abstract
@@ -42,4 +42,5 @@ We will specifically describe how to run an instance of network simplex using th
 Our [project folder](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/44d88ff937b4741396f7c3278cf62719c864452c/Network%20Simplex%20Algorithm%20-%20Ari%2C%20Baihan%2C%20Grace) will contain our poster and relevant Python code.
 
 # Bibliography
+B. Korte, J. Vygen, Combinatorial Optimization, 6th edition, Theory and Algorithms, Springer, 2018 
 
