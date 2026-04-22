@@ -12,5 +12,28 @@ The network simplex algorithm is a specialized form of the simplex method for th
 
 The network simplex algorithm maintains a strongly feasible spanning tree structure and iteratively improves the associated flow. If there exists an edge $e\in L$ with $c^\pi(e)<0$ or an edge $e\in U$ with $c^\pi(e)>0$, then $e$ is selected as an entering edge. The fundamental circuit $C$ of $e$ is formed by adding $e$ to the tree, creating a unique circuit consisting of $e$ together with the corresponding path in the tree. The algorithm then augments the current flow along $C$ by the maximum amount allowed by the residual capacities. As a result, some edge on the circuit reaches one of its bounds and leaves the tree, moving into $L$ or $U$, while the entering edge becomes part of the updated tree. The potential is adjusted so that it remains associated with the new spanning tree structure. Repeating this procedure produces a finite algorithm that returns an optimum solution. Thus, the network simplex algorithm provides a natural network interpretation of simplex pivots, combining spanning tree structures, reduced costs, and augmentation along fundamental circuits in a unified framework.
 
+There exist many algorithms to solve the minimum cost flow problem [Korte \& Vygen 9.3--9.6].
+In particular, we will be examining the network simplex algorithm, a special transformation of the simplex algorithm for linear programs.
+Like the simplex algorithm, the network simplex algorithm works by taking pivot steps between basic solutions until it reaches an optimal solution.
+In the network simplex algorithm, the basic solutions take the form of spanning tree solutions.
+Given a minimum cost flow problem $(G, u, b, c)$, we define a spanning tree solution as a $b$-flow $f$ such that the directed graph given by $(V(G), \{e \in E(G): 0 < f(e) < u(e)\})$ contains no undirected circuit.
+The pivot steps correspond to to redirecting flow along cycles in the graph to reach a different spanning tree.
+
+We build the network simplex algorithm off the following two statements, which are proven in Korte \& Vygen 9.6.
+First, every feasible instance of the minimum cost flow problem has an optimal solution which is a spanning tree solution.
+Second, the basic solutions of
+$$
+\begin{array}{rcll}
+	\Big\{x \in \RR^{E(G)} &:& 0 \leq x_e \leq u(e)  & \forall e \in E(G) \\[0.3em]
+			   & &  \displaystyle\sum_{(u, v) \in E(G)} x_{uv} - \displaystyle\sum_{(v, w) \in E(G)} x_{vw} = b(v)  & \forall v \in V(G)
+	\Big\},
+\end{array}
+$$
+are precisely the spanning tree solutions of $(G, u, b, c)$.
+Along with the objective function $\sum_{e \in E(G)} c(e)x_e$, which we seek to minimize, this feasible region is a linear program formulation of the minimum cost flow problem.
+These statements lead directly to the formulation of the network simplex algorithm.
+
+In addition to explaining the theory of the network simplex algorithm, we will conclude our project with a brief exploration of how the algorithm can be implemented in code.
+We will specifically describe how to run an instance of network simplex using the Python package NetworkX, which provides a robust set of network analysis tools.
 
 
