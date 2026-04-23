@@ -23,7 +23,7 @@ Although the model is intentionally simplified, the approach illustrates how opt
 
 The files related to this project can be found in the following subfolder of the repository:
 
-/Electric Flow algorithm_Khadija/
+/Electric_Flow_algorithm_Khadija/
 
 This folder contains:
 
