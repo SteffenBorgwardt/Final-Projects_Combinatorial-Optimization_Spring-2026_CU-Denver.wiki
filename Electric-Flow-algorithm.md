@@ -16,8 +16,8 @@ Although the model is intentionally simplified, the approach illustrates how opt
 
 
 ## Bibliography
--[1] Davis P. Williamson, "Network Flow Algorithm", Cornell University,2019.
--[2] Ayman M. OTHMAN MOHAMED, "Graph-Based Power Flow Solution Methods for Electric Power Systems", Waterloo, Ontario, Canada, 2022.
+- [1] Davis P. Williamson, "Network Flow Algorithm", Cornell University,2019.
+- [2] Ayman M. OTHMAN MOHAMED, "Graph-Based Power Flow Solution Methods for Electric Power Systems", Waterloo, Ontario, Canada, 2022.
 
 ## Repository Structure:
 
@@ -25,9 +25,9 @@ The files related to this project can be found in the following subfolder of the
 
 /Electric Flow algorithm_Khadija/
 
--This folder contains:
+- This folder contains:
 
--code for implementing the Edmonds–Karp algorithm
--Simulation files and results
--Documentation explaining the implementation and results
+- code for implementing the Edmonds–Karp algorithm
+- Simulation files and results
+- Documentation explaining the implementation and results
 
