@@ -1,4 +1,4 @@
-**Abstract
+**Abstract**
 
 Our project looks at three shortest path finding algorithms: Dijkstra's algorithm, the Bellman-Ford algorithm, and Johnson's algorithm.
 
