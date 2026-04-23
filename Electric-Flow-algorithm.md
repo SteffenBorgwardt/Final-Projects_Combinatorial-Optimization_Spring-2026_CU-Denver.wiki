@@ -25,7 +25,7 @@ The files related to this project can be found in the following subfolder of the
 
 /Electric Flow algorithm_Khadija/
 
-- This folder contains:
+This folder contains:
 
 - code for implementing the Edmonds–Karp algorithm
 - Simulation files and results
