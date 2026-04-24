@@ -12,14 +12,12 @@ If $\Pi_1$ and $\Pi_2$ are two decision problems and there exists a polynomial-t
 If an algorithm $A$ exists for a problem $\Pi_2$ and we have that $\Pi_1\propto\Pi_2,$ then $\Pi_1$ can be solved by use of $A.$ Recalling that $\Pi_1(x)=\Pi_2(R(x)),$ a feasible algorithm for solving $\Pi_1$ consists of the subroutine: 
 
 
-\begin{algorithm}
-\begin{algorithmic}[1]
-\Procedure{Reduction Subroutine}{}
-\State Reduce $\Pi_1$ to $\Pi_2$
-\State Use algorithm $A$ to solve $\Pi_2$
-\State Return solution
-\end{algorithmic}
-\end{algorithm}
+
+
+Reduce $\Pi_1$ to $\Pi_2$
+Use algorithm $A$ to solve $\Pi_2$
+Return solution
+
 
 
 
