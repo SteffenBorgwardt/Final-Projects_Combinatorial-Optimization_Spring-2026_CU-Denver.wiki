@@ -15,7 +15,7 @@ If an algorithm $A$ exists for a problem $\Pi_2$ and we have that $\Pi_1\propto\
 * Return solution
 
 
-For example the topological sorting algorithm is known to solve the shortest path problem on a directed acyclic graph in $O(V+E)$. To solve the longest path problem, we let our polynomial-time function flip the sign of each arc, ie, $R(c(e))=-|c(e)|$. $R(c(e)))$ runs in $O(|E|).$ Using this algorithm, we can find the longest path in $O(V+E).$ Of course this is a polynomial-time algorithm, so the longest path problem on a directed acyclic graph is in $P.$ \\
+For example the topological sorting algorithm is known to solve the shortest path problem on a directed acyclic graph in $O(V+E)$. To solve the longest path problem, we let our polynomial-time function flip the sign of each arc, ie, $R(c(e))=-|c(e)|$. $R(c(e)))$ runs in $O(|E|).$ Using this algorithm, we can find the longest path in $O(V+E).$ Of course this is a polynomial-time algorithm, so the longest path problem on a directed acyclic graph is in $P.$ 
 
 In general, if an algorithm only needs to call the reduction subroutine a polynomial number of times, this framework can be very useful and the presentation of this project will include an example of such a case.
 
@@ -30,5 +30,5 @@ NP-Comeplete: A problem $\Pi_2$ is NP-complete if $\Pi_2\in NP$ and for every pr
 
 
 
-It's relatively straightforward to show a problem is in P or NP, but showing that for all $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2$  was not done for any $\Pi_2$, until 1971 when Cook showed that the satisfyability problem is NP-Complete. Since then, and because of transitivity of polynomial reductions, to show a problem $\Pi_2$ is NP-complete, one must simply show that there exists an NP-complete problem $\Pi_1$ such that $\Pi_1\propto\Pi_2.$\\
+It's relatively straightforward to show a problem is in P or NP, but showing that for all $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2$  was not done for any $\Pi_2$, until 1971 when Cook showed that the satisfyability problem is NP-Complete. Since then, and because of transitivity of polynomial reductions, to show a problem $\Pi_2$ is NP-complete, one must simply show that there exists an NP-complete problem $\Pi_1$ such that $\Pi_1\propto\Pi_2.$
 
