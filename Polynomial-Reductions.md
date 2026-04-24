@@ -4,15 +4,15 @@ Author: [Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combin
 
 A polynomial reduction is a way to relate the complexity of one problem to another and is useful for algorithm design and problem classification.
 
-If $\Pi_1$ and $\Pi_2$ are two decision problems and there exists a polynomial-time function $ R:\{0,1\}^*\to\{0,1\}^* $ such that, for every $x\in X,$ $\Pi_1(x)=\Pi_2(R(x)),$ we say that $\Pi_1$ polynomially reduces to $\Pi_2$ and denote this by $\Pi_1\propto\Pi_2.$ 
+If $\Pi_1$ and $\Pi_2$ are two decision problems and there exists a polynomial-time function $R: \{0,1\}^{\ast} \to \{0,1\}^{\ast}$ such that, for every $x\in X,$ $\Pi_1(x)=\Pi_2(R(x)),$ we say that $\Pi_1$ polynomially reduces to $\Pi_2$ and denote this by $\Pi_1\propto\Pi_2.$ 
 
 
 ### Designing Algorithms
 If an algorithm $A$ exists for a problem $\Pi_2$ and we have that $\Pi_1\propto\Pi_2,$ then $\Pi_1$ can be solved by use of $A.$ Recalling that $\Pi_1(x)=\Pi_2(R(x)),$ a feasible algorithm for solving $\Pi_1$ consists of the subroutine: 
 
-* Reduce $\Pi_1$ to $\Pi_2$
-* Use algorithm $A$ to solve $\Pi_2$
-* Return solution
+1. Reduce $\Pi_1$ to $\Pi_2$
+2. Use algorithm $A$ to solve $\Pi_2$
+3. Return solution
 
 
 For example the topological sorting algorithm is known to solve the shortest path problem on a directed acyclic graph in $O(V+E)$. To solve the longest path problem, we let our polynomial-time function flip the sign of each arc, ie, $R(c(e))=-|c(e)|$. $R(c(e)))$ runs in $O(|E|).$ Using this algorithm, we can find the longest path in $O(V+E).$ Of course this is a polynomial-time algorithm, so the longest path problem on a directed acyclic graph is in $P.$ 
