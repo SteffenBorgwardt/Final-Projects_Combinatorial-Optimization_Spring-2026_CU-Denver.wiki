@@ -2,9 +2,7 @@ Author: [Raina Burton](https://github.com/SteffenBorgwardt/Final-Projects_Combin
 
 
 
-A polynomial reduction is a way to relate the complexity of one problem to another and is useful for algorithm design and problem classification.
-
-If $\Pi_1$ and $\Pi_2$ are two decision problems and there exists a polynomial-time function $R: \lbrace 0,1 \rbrace^* \to \lbrace 0,1 \rbrace^*$ such that, for every $x\in X,$ $\Pi_1(x)=\Pi_2(R(x)),$ we say that $\Pi_1$ polynomially reduces to $\Pi_2$ and denote this by $\Pi_1\propto\Pi_2.$ 
+A polynomial reduction is a way to relate the complexity of one problem to another and is useful for algorithm design and problem classification. If $\Pi_1$ and $\Pi_2$ are two decision problems and there exists a polynomial-time function $R: \lbrace 0,1 \rbrace^* \to \lbrace 0,1 \rbrace^*$ such that, for every $x\in X,$ $\Pi_1(x)=\Pi_2(R(x)),$ we say that $\Pi_1$ polynomially reduces to $\Pi_2$ and denote this by $\Pi_1\propto\Pi_2.$ 
 
 
 ### Designing Algorithms
