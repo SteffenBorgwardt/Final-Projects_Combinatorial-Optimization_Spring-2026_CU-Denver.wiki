@@ -1,4 +1,4 @@
-#### **Author** Lanqing Zhao
+#### **Author** [Lanqing Zhao](url)
 
 ## Abstract
 In the areas of algorithm and time-complexity, many of the problems are NP-hard or NP-complete, and thus they do not have exact and efficient polynomial-time solutions. This project studies some fundamental paradigms to transform algorithms into pseudo-polynomial time or polynomial-time solutions from NP-hard or NP-complete. In this project, we will primarily focus on geometric improvement approach, dynamic programming, and bit-scaling and explore certain algorithms that follow such paradigms.
