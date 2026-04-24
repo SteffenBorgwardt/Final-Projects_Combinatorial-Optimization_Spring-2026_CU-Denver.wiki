@@ -18,3 +18,4 @@ The second paradigm is dynamic programming, and its core idea is to recursively 
 The last one will be the application of bit-scaling method primarily in network flow problems. The scaling method is applied when the algorithm depends on the large magnitude of of input, and such large number will often be in pseudo-polynomial time. The bit-scaling method will decompose the input U into binary bits of U, and in each step we will solve and refine the approximation of the original problem. We will start with the roughest approximation (the highest bit) and move forward toward the lowest, thereby reducing the error during each step. In the end, instead of solving a $O(U)$, we eventually solve $O(\log_2 U)$.
 
 ### Bibliography
+R.K. Ahuja, T.L. Magnanti, J. B. Orlin, **Network Flows**, Prentice-Hall, 1993
