@@ -28,5 +28,5 @@ It's relatively straightforward to show a problem is in P or NP, but showing tha
 
 ---
 **References**
-1. Garey, M. R., & Johnson, D. S. (1979). *Computers and Intractability: A Guide to the Theory of NP-Completeness*. W. H. Freeman.
+1. Garey, M. R., & Johnson, D. S. (1979). *Computers and Intractability: A Guide to the Theory of NP-Completeness*. W. H. Freeman.(https://skyline.ucdenver.edu/record=b1250287~S0)
 2. Barak, B. (2023). *Polynomial-time reductions* (Chapter 14). Introduction to Theoretical Computer Science. [https://files.boazbarak.org/introtcs/lec_12_NP.pdf](https://files.boazbarak.org/introtcs/lec_12_NP.pdf)
