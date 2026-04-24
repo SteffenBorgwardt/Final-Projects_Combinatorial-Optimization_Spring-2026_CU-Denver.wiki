@@ -26,3 +26,6 @@ In general, if an algorithm only needs to call the reduction subroutine a polyno
 
 It's relatively straightforward to show a problem is in P or NP, but showing that for all $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2$  was not done for any $\Pi_2$, until 1971 when Cook showed that the satisfyability problem is NP-Complete. Since then, and because of transitivity of polynomial reductions, to show a problem $\Pi_2$ is NP-complete, one must simply show that there exists an NP-complete problem $\Pi_1$ such that $\Pi_1\propto\Pi_2.$
 
+---
+**References**
+1. Garey, M. R., & Johnson, D. S. (1979). *Computers and Intractability: A Guide to the Theory of NP-Completeness*. W. H. Freeman.
