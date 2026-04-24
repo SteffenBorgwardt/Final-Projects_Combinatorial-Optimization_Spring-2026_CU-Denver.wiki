@@ -22,13 +22,9 @@ In general, if an algorithm only needs to call the reduction subroutine a polyno
 
 
 ### Classifying Problems
-P: A decision problem $\Pi$ is in $P$ if there exists a polynomial-time algorithm that solves it.
-NP: A decision problem is in $NP$ if there exists a polynomial time verification algorithm.
-NP-Comeplete: A problem $\Pi_2$ is NP-complete if $\Pi_2\in NP$ and for every problem $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2.$
-
-
-
-
+* P: A decision problem $\Pi$ is in $P$ if there exists a polynomial-time algorithm that solves it.
+* NP: A decision problem is in $NP$ if there exists a polynomial time verification algorithm.
+* NP-Comeplete: A problem $\Pi_2$ is NP-complete if $\Pi_2\in NP$ and for every problem $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2.$
 
 It's relatively straightforward to show a problem is in P or NP, but showing that for all $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2$  was not done for any $\Pi_2$, until 1971 when Cook showed that the satisfyability problem is NP-Complete. Since then, and because of transitivity of polynomial reductions, to show a problem $\Pi_2$ is NP-complete, one must simply show that there exists an NP-complete problem $\Pi_1$ such that $\Pi_1\propto\Pi_2.$
 
