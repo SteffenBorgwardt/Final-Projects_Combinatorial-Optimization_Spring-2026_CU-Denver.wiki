@@ -21,7 +21,7 @@ In general, if an algorithm only needs to call the reduction subroutine a polyno
 
 
 
-
+### Classifying Problems
 P: A decision problem $\Pi$ is in $P$ if there exists a polynomial-time algorithm that solves it.
 NP: A decision problem is in $NP$ if there exists a polynomial time verification algorithm.
 NP-Comeplete: A problem $\Pi_2$ is NP-complete if $\Pi_2\in NP$ and for every problem $\Pi_1\in NP,$ $\Pi_1\propto\Pi_2.$
