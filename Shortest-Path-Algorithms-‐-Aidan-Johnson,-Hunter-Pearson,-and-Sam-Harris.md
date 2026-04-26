@@ -1,3 +1,5 @@
+Authors: [Aidan Johnson](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Aidan-Johnson), [Hunter Pearson](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Hunter-Pearson), and [Sam Harris](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Sam-Harris)
+
 **Abstract**
 
 Our project looks at three shortest path finding algorithms: Dijkstra's algorithm, the Bellman-Ford algorithm, and Johnson's algorithm.
@@ -22,5 +24,8 @@ The transformation begins by adding a dummy node $q$ to the original graph with 
 The algorithmic complexity of Johnson's algorithm is $O(|V|^2\log{|V|} + |V||E|)$.  When a graph is sparse, that is, $|E| = O(|V|)$, Johnson's algorithm can outperform Floyd-Warshall, which has complexity $O(|V|^3)$.
 
 
-
 [Here is the link to our project folder](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/main/Shortest%20Path%20Algorithms%20-%20Aidan%2C%20Hunter%2C%20Sam)
+
+**Sources**
+-Bernhard Korte and Jens Vygen, Combinatorial Optimization: Theory and Algorithms, 6th ed., Springer, 2018.
+-MIT OpenCourseWare. 6.006 Introduction to Algorithms, Lecture 14 (Spring 2020). Massachusetts Institute of Technology.
