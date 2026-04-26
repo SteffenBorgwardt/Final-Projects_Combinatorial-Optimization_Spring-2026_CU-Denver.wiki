@@ -27,5 +27,5 @@ The algorithmic complexity of Johnson's algorithm is $O(|V|^2\log{|V|} + |V||E|)
 [Here is the link to our project folder](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/main/Shortest%20Path%20Algorithms%20-%20Aidan%2C%20Hunter%2C%20Sam)
 
 **Sources**
--Bernhard Korte and Jens Vygen, Combinatorial Optimization: Theory and Algorithms, 6th ed., Springer, 2018.
--MIT OpenCourseWare. 6.006 Introduction to Algorithms, Lecture 14 (Spring 2020). Massachusetts Institute of Technology.
+- Bernhard Korte and Jens Vygen, Combinatorial Optimization: Theory and Algorithms, 6th ed., Springer, 2018.
+- MIT OpenCourseWare. 6.006 Introduction to Algorithms, Lecture 14 (Spring 2020). Massachusetts Institute of Technology.
