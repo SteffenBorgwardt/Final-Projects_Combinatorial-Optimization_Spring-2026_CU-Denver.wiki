@@ -13,4 +13,6 @@ Examples are provided of applications of the UFLP -- metric and nonmetric -- to 
 
 ## Project Files
 
+Files for this project can be found at [The Uncapacited Facility Location and K-Median Problems Files](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/main/The%20Uncapacitated%20Facility%20Location%20and%20K-Median%20Problems)
+
 ## Bibliography
