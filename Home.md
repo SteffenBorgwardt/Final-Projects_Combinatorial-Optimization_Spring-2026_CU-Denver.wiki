@@ -50,3 +50,5 @@ Please add this information as per project plan.
 
 [The Uncapacitated Facility Location and K-median Problems - John Pflugh](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/The-Uncapacitated-Facility-Location-and-K%E2%80%90median-Problems)
 
+[Electric Flow Algorithm for Power Distribution - Khadija Amdored](https://github.com/Amdoredk/khadija-Amdored/tree/main/Electric_Flow_algorithm_Khadija)
+
