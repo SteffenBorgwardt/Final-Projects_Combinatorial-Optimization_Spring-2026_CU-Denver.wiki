@@ -23,7 +23,7 @@ Although the model is intentionally simplified, the approach illustrates how opt
 
 The files related to this project can be found in the following subfolder of the repository:
 
-[Electric Flow Algorithm – Khadija Amdored](https://github.com/Amdoredk/khadija-Amdored/Electric_Flow_algorithm_Khadija)
+[Electric Flow Algorithm - Khadija Amdored](https://github.com/Amdoredk/Electric_Flow_algorithm_Khadija)
 
 This folder contains:
 
