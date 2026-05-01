@@ -25,6 +25,9 @@ The files related to this project can be found in the following subfolder of the
 
 [Electric Flow Algorithm for Power Distribution - Khadija Amdored](https://github.com/Amdoredk/khadija-Amdored/tree/main/Electric_Flow_algorithm_Khadija)
 
+## Final Project
+[[Electric Flow algorithm]]
+
 This folder contains:
 
 - code for implementing the Edmonds–Karp algorithm
