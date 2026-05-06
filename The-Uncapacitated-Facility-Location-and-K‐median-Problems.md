@@ -16,3 +16,17 @@ Examples are provided of applications of the UFLP -- metric and nonmetric -- to 
 Files for this project can be found at [The Uncapacited Facility Location and K-Median Problems Files](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/main/The%20Uncapacitated%20Facility%20Location%20and%20K-Median%20Problems)
 
 ## Bibliography
+
+Charikar, Moses, and Sudipto Guha. 2005. “Improved Combinatorial Algorithms for Facility Location Problems.” SIAM Journal on Computing 34 (4): 803–24. doi:10.1137/S0097539701398594.
+
+Guha, Sudipto, and Samir Khuller. 1999. “Greedy Strikes Back: Improved Facility Location Algorithms.” Journal of Algorithms 31 (1): 228–48. doi:10.1006/jagm.1998.0993.
+
+Jain, Kamal, Mohammad Mahdian, Evangelos Markakis, Amin Saberi, and Vijay V. Vazirani. 2002. “Greedy Facility Location Algorithms Analyzed Using Dual Fitting with Factor-Revealing LP.” arXiv. doi:10.48550/ARXIV.CS/0207028.
+
+Jain, Kamal, and Vijay V. Vazirani. 2001. “Approximation Algorithms for Metric Facility Location and k -Median Problems Using the Primal-Dual Schema and Lagrangian Relaxation.” Journal of the ACM 48 (2): 274–96. doi:10.1145/375827.375845.
+
+Korte, Bernhard, and Jens Vygen. 2018. “Facility Location.” In Combinatorial Optimization: Theory and Algorithms. Vol. 21. Algorithms and Combinatorics. Berlin, Heidelberg: Springer Berlin Heidelberg. doi:10.1007/978-3-662-56039-6.
+
+Mahdian, Mohammad, Yinyu Ye, and Jiawei Zhang. 2006. “Approximation Algorithms for Metric Facility Location Problems.” SIAM Journal on Computing 36 (2): 411–32. doi:10.1137/S0097539703435716.
+
+Young, Neal E. 2025. “An Improved Approximation Algorithm for K-Median.” arXiv. doi:10.48550/ARXIV.2511.12230.
