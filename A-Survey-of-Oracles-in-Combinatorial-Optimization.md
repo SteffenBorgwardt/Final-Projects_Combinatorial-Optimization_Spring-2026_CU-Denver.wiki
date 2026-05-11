@@ -1,6 +1,6 @@
 Authors: [Amanda Ward](https://github.com/SteffenBodrgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Amanda-Ward), [Michael Boyce](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Michael-Boyce)
 
-# Abstract
+## Abstract
 
 Combinatorial optimization problems are hard! Many can be formulated as independence systems. An independence system $(E,\mathcal{F})$ is specified by a ground set E and a collection $\mathcal{F}$ of subsets $\mathcal{F}\subseteq E$ which satisfy a given criterion for independence; such sets are the independent sets associated with our independence system.
 
