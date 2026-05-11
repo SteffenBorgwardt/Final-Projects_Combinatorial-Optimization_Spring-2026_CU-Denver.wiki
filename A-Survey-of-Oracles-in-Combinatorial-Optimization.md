@@ -9,6 +9,9 @@ In general, we likely do not have a full description of the independent sets. An
 We compare oracles for several well-known combinatorial optimization problems, such as the traveling salesman problem, the shortest path problem, the minimum spanning tree problem, and the knapsack problem. Given a network, the traveling salesman problem is to find a minimum cost Hamiltonian cycle. The shortest path problem is to find the shortest path in a graph. The knapsack problem has a different flavor: given a set of $n$ objects with weights, values, and a weight limit, find a subset with the most value below the weight limit. For each of these problems, the mentioned oracles are not always polynomially equivalent. We examine multiple oracles for each optimization problem and analyze the complexity of each one, compared to the complexity of the problem itself.
 
 
+## Materials
+Our project poster can be found [here](url)
+
 ## References
 B. Korte, J. Vygen, Combinatorial Optimization, 6th edition, Theory and Algorithms, Springer, 2018
 
