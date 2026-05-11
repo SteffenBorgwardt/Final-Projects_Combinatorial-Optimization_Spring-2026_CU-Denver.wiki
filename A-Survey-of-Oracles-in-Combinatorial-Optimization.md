@@ -10,7 +10,7 @@ We compare oracles for several well-known combinatorial optimization problems, s
 
 
 ## Materials
-Our project poster can be found [here](url)
+Our project poster can be found [here](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/tree/main/A%20Survey%20of%20Oracles%20in%20Combinatorial%20Optimization%20%E2%80%90%20Amanda%2C%20Michael)!
 
 ## References
 B. Korte, J. Vygen, Combinatorial Optimization, 6th edition, Theory and Algorithms, Springer, 2018
