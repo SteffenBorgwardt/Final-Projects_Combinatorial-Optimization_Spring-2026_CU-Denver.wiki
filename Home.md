@@ -29,8 +29,6 @@ Welcome to the wiki for the Final Projects of **Math 7825 - Combinatorial Optimi
 
 [John Pflugh](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/John-Pflugh)
 
-Please add this information as per project plan.
-
 ## **Projects**
 
 [From cascade to interactome: a COVID-19 network for minimum vertex cut analysis - Carol Kiekhaefer](https://github.com/SteffenBorgwardt/Final-Projects_Combinatorial-Optimization_Spring-2026_CU-Denver/wiki/Projects-Carol%E2%80%90Kiekhaefer%E2%80%90Project#final-project---carol-kiekhaefer)
